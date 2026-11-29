@@ -1133,3 +1133,85 @@ data,issue,status,iteracao,iteracao_inicio,fonte,data_extracao,comando_ou_query
 2026-11-28,122,Concluído,Semana 2026-W47,2026-11-16,GitHub GraphQL (projectV2),2026-11-28,repositoryOwner(login: FCTE-Qualidade-de-Software-1) { projectV2(number: 54) { items { fieldValues } } }
 2026-11-28,123,Concluído,Semana 2026-W47,2026-11-16,GitHub GraphQL (projectV2),2026-11-28,repositoryOwner(login: FCTE-Qualidade-de-Software-1) { projectV2(number: 54) { items { fieldValues } } }
 2026-11-28,143,Concluído,Semana 2026-W48,2026-11-23,GitHub GraphQL (projectV2),2026-11-28,repositoryOwner(login: FCTE-Qualidade-de-Software-1) { projectV2(number: 54) { items { fieldValues } } }
+2026-11-29,1,Concluído,,,GitHub GraphQL (projectV2),2026-11-29,repositoryOwner(login: FCTE-Qualidade-de-Software-1) { projectV2(number: 54) { items { fieldValues } } }
+2026-11-29,2,Concluído,,,GitHub GraphQL (projectV2),2026-11-29,repositoryOwner(login: FCTE-Qualidade-de-Software-1) { projectV2(number: 54) { items { fieldValues } } }
+2026-11-29,3,Concluído,,,GitHub GraphQL (projectV2),2026-11-29,repositoryOwner(login: FCTE-Qualidade-de-Software-1) { projectV2(number: 54) { items { fieldValues } } }
+2026-11-29,4,Concluído,,,GitHub GraphQL (projectV2),2026-11-29,repositoryOwner(login: FCTE-Qualidade-de-Software-1) { projectV2(number: 54) { items { fieldValues } } }
+2026-11-29,5,Concluído,,,GitHub GraphQL (projectV2),2026-11-29,repositoryOwner(login: FCTE-Qualidade-de-Software-1) { projectV2(number: 54) { items { fieldValues } } }
+2026-11-29,6,Concluído,,,GitHub GraphQL (projectV2),2026-11-29,repositoryOwner(login: FCTE-Qualidade-de-Software-1) { projectV2(number: 54) { items { fieldValues } } }
+2026-11-29,7,Concluído,,,GitHub GraphQL (projectV2),2026-11-29,repositoryOwner(login: FCTE-Qualidade-de-Software-1) { projectV2(number: 54) { items { fieldValues } } }
+2026-11-29,8,Concluído,,,GitHub GraphQL (projectV2),2026-11-29,repositoryOwner(login: FCTE-Qualidade-de-Software-1) { projectV2(number: 54) { items { fieldValues } } }
+2026-11-29,9,Concluído,,,GitHub GraphQL (projectV2),2026-11-29,repositoryOwner(login: FCTE-Qualidade-de-Software-1) { projectV2(number: 54) { items { fieldValues } } }
+2026-11-29,10,Concluído,,,GitHub GraphQL (projectV2),2026-11-29,repositoryOwner(login: FCTE-Qualidade-de-Software-1) { projectV2(number: 54) { items { fieldValues } } }
+2026-11-29,11,Concluído,,,GitHub GraphQL (projectV2),2026-11-29,repositoryOwner(login: FCTE-Qualidade-de-Software-1) { projectV2(number: 54) { items { fieldValues } } }
+2026-11-29,12,Concluído,,,GitHub GraphQL (projectV2),2026-11-29,repositoryOwner(login: FCTE-Qualidade-de-Software-1) { projectV2(number: 54) { items { fieldValues } } }
+2026-11-29,13,Concluído,,,GitHub GraphQL (projectV2),2026-11-29,repositoryOwner(login: FCTE-Qualidade-de-Software-1) { projectV2(number: 54) { items { fieldValues } } }
+2026-11-29,14,Concluído,,,GitHub GraphQL (projectV2),2026-11-29,repositoryOwner(login: FCTE-Qualidade-de-Software-1) { projectV2(number: 54) { items { fieldValues } } }
+2026-11-29,15,Concluído,Semana 2026-W46,2026-11-09,GitHub GraphQL (projectV2),2026-11-29,repositoryOwner(login: FCTE-Qualidade-de-Software-1) { projectV2(number: 54) { items { fieldValues } } }
+2026-11-29,16,Concluído,Semana 2026-W46,2026-11-09,GitHub GraphQL (projectV2),2026-11-29,repositoryOwner(login: FCTE-Qualidade-de-Software-1) { projectV2(number: 54) { items { fieldValues } } }
+2026-11-29,17,Concluído,Semana 2026-W46,2026-11-09,GitHub GraphQL (projectV2),2026-11-29,repositoryOwner(login: FCTE-Qualidade-de-Software-1) { projectV2(number: 54) { items { fieldValues } } }
+2026-11-29,18,Concluído,Semana 2026-W46,2026-11-09,GitHub GraphQL (projectV2),2026-11-29,repositoryOwner(login: FCTE-Qualidade-de-Software-1) { projectV2(number: 54) { items { fieldValues } } }
+2026-11-29,19,Concluído,Semana 2026-W46,2026-11-09,GitHub GraphQL (projectV2),2026-11-29,repositoryOwner(login: FCTE-Qualidade-de-Software-1) { projectV2(number: 54) { items { fieldValues } } }
+2026-11-29,20,Concluído,Semana 2026-W46,2026-11-09,GitHub GraphQL (projectV2),2026-11-29,repositoryOwner(login: FCTE-Qualidade-de-Software-1) { projectV2(number: 54) { items { fieldValues } } }
+2026-11-29,21,Concluído,Semana 2026-W46,2026-11-09,GitHub GraphQL (projectV2),2026-11-29,repositoryOwner(login: FCTE-Qualidade-de-Software-1) { projectV2(number: 54) { items { fieldValues } } }
+2026-11-29,22,Concluído,Semana 2026-W46,2026-11-09,GitHub GraphQL (projectV2),2026-11-29,repositoryOwner(login: FCTE-Qualidade-de-Software-1) { projectV2(number: 54) { items { fieldValues } } }
+2026-11-29,23,Concluído,,,GitHub GraphQL (projectV2),2026-11-29,repositoryOwner(login: FCTE-Qualidade-de-Software-1) { projectV2(number: 54) { items { fieldValues } } }
+2026-11-29,24,Concluído,,,GitHub GraphQL (projectV2),2026-11-29,repositoryOwner(login: FCTE-Qualidade-de-Software-1) { projectV2(number: 54) { items { fieldValues } } }
+2026-11-29,25,Concluído,,,GitHub GraphQL (projectV2),2026-11-29,repositoryOwner(login: FCTE-Qualidade-de-Software-1) { projectV2(number: 54) { items { fieldValues } } }
+2026-11-29,26,Concluído,Semana 2026-W46,2026-11-09,GitHub GraphQL (projectV2),2026-11-29,repositoryOwner(login: FCTE-Qualidade-de-Software-1) { projectV2(number: 54) { items { fieldValues } } }
+2026-11-29,27,Concluído,,,GitHub GraphQL (projectV2),2026-11-29,repositoryOwner(login: FCTE-Qualidade-de-Software-1) { projectV2(number: 54) { items { fieldValues } } }
+2026-11-29,28,Concluído,,,GitHub GraphQL (projectV2),2026-11-29,repositoryOwner(login: FCTE-Qualidade-de-Software-1) { projectV2(number: 54) { items { fieldValues } } }
+2026-11-29,29,Concluído,,,GitHub GraphQL (projectV2),2026-11-29,repositoryOwner(login: FCTE-Qualidade-de-Software-1) { projectV2(number: 54) { items { fieldValues } } }
+2026-11-29,30,Concluído,,,GitHub GraphQL (projectV2),2026-11-29,repositoryOwner(login: FCTE-Qualidade-de-Software-1) { projectV2(number: 54) { items { fieldValues } } }
+2026-11-29,31,Concluído,,,GitHub GraphQL (projectV2),2026-11-29,repositoryOwner(login: FCTE-Qualidade-de-Software-1) { projectV2(number: 54) { items { fieldValues } } }
+2026-11-29,32,Concluído,,,GitHub GraphQL (projectV2),2026-11-29,repositoryOwner(login: FCTE-Qualidade-de-Software-1) { projectV2(number: 54) { items { fieldValues } } }
+2026-11-29,52,Concluído,Semana 2026-W46,2026-11-09,GitHub GraphQL (projectV2),2026-11-29,repositoryOwner(login: FCTE-Qualidade-de-Software-1) { projectV2(number: 54) { items { fieldValues } } }
+2026-11-29,53,Concluído,Semana 2026-W46,2026-11-09,GitHub GraphQL (projectV2),2026-11-29,repositoryOwner(login: FCTE-Qualidade-de-Software-1) { projectV2(number: 54) { items { fieldValues } } }
+2026-11-29,54,Concluído,Semana 2026-W46,2026-11-09,GitHub GraphQL (projectV2),2026-11-29,repositoryOwner(login: FCTE-Qualidade-de-Software-1) { projectV2(number: 54) { items { fieldValues } } }
+2026-11-29,55,Concluído,Semana 2026-W46,2026-11-09,GitHub GraphQL (projectV2),2026-11-29,repositoryOwner(login: FCTE-Qualidade-de-Software-1) { projectV2(number: 54) { items { fieldValues } } }
+2026-11-29,56,Concluído,Semana 2026-W46,2026-11-09,GitHub GraphQL (projectV2),2026-11-29,repositoryOwner(login: FCTE-Qualidade-de-Software-1) { projectV2(number: 54) { items { fieldValues } } }
+2026-11-29,57,Concluído,Semana 2026-W46,2026-11-09,GitHub GraphQL (projectV2),2026-11-29,repositoryOwner(login: FCTE-Qualidade-de-Software-1) { projectV2(number: 54) { items { fieldValues } } }
+2026-11-29,58,Concluído,Semana 2026-W46,2026-11-09,GitHub GraphQL (projectV2),2026-11-29,repositoryOwner(login: FCTE-Qualidade-de-Software-1) { projectV2(number: 54) { items { fieldValues } } }
+2026-11-29,59,Concluído,Semana 2026-W46,2026-11-09,GitHub GraphQL (projectV2),2026-11-29,repositoryOwner(login: FCTE-Qualidade-de-Software-1) { projectV2(number: 54) { items { fieldValues } } }
+2026-11-29,60,Concluído,Semana 2026-W46,2026-11-09,GitHub GraphQL (projectV2),2026-11-29,repositoryOwner(login: FCTE-Qualidade-de-Software-1) { projectV2(number: 54) { items { fieldValues } } }
+2026-11-29,61,Concluído,Semana 2026-W47,2026-11-16,GitHub GraphQL (projectV2),2026-11-29,repositoryOwner(login: FCTE-Qualidade-de-Software-1) { projectV2(number: 54) { items { fieldValues } } }
+2026-11-29,62,Concluído,Semana 2026-W47,2026-11-16,GitHub GraphQL (projectV2),2026-11-29,repositoryOwner(login: FCTE-Qualidade-de-Software-1) { projectV2(number: 54) { items { fieldValues } } }
+2026-11-29,63,Concluído,Semana 2026-W47,2026-11-16,GitHub GraphQL (projectV2),2026-11-29,repositoryOwner(login: FCTE-Qualidade-de-Software-1) { projectV2(number: 54) { items { fieldValues } } }
+2026-11-29,64,Concluído,Semana 2026-W47,2026-11-16,GitHub GraphQL (projectV2),2026-11-29,repositoryOwner(login: FCTE-Qualidade-de-Software-1) { projectV2(number: 54) { items { fieldValues } } }
+2026-11-29,65,Concluído,Semana 2026-W47,2026-11-16,GitHub GraphQL (projectV2),2026-11-29,repositoryOwner(login: FCTE-Qualidade-de-Software-1) { projectV2(number: 54) { items { fieldValues } } }
+2026-11-29,66,Concluído,Semana 2026-W47,2026-11-16,GitHub GraphQL (projectV2),2026-11-29,repositoryOwner(login: FCTE-Qualidade-de-Software-1) { projectV2(number: 54) { items { fieldValues } } }
+2026-11-29,67,Concluído,Semana 2026-W47,2026-11-16,GitHub GraphQL (projectV2),2026-11-29,repositoryOwner(login: FCTE-Qualidade-de-Software-1) { projectV2(number: 54) { items { fieldValues } } }
+2026-11-29,68,Concluído,Semana 2026-W47,2026-11-16,GitHub GraphQL (projectV2),2026-11-29,repositoryOwner(login: FCTE-Qualidade-de-Software-1) { projectV2(number: 54) { items { fieldValues } } }
+2026-11-29,69,Concluído,Semana 2026-W47,2026-11-16,GitHub GraphQL (projectV2),2026-11-29,repositoryOwner(login: FCTE-Qualidade-de-Software-1) { projectV2(number: 54) { items { fieldValues } } }
+2026-11-29,70,Concluído,Semana 2026-W47,2026-11-16,GitHub GraphQL (projectV2),2026-11-29,repositoryOwner(login: FCTE-Qualidade-de-Software-1) { projectV2(number: 54) { items { fieldValues } } }
+2026-11-29,71,Concluído,Semana 2026-W47,2026-11-16,GitHub GraphQL (projectV2),2026-11-29,repositoryOwner(login: FCTE-Qualidade-de-Software-1) { projectV2(number: 54) { items { fieldValues } } }
+2026-11-29,72,Concluído,Semana 2026-W47,2026-11-16,GitHub GraphQL (projectV2),2026-11-29,repositoryOwner(login: FCTE-Qualidade-de-Software-1) { projectV2(number: 54) { items { fieldValues } } }
+2026-11-29,73,Concluído,Semana 2026-W47,2026-11-16,GitHub GraphQL (projectV2),2026-11-29,repositoryOwner(login: FCTE-Qualidade-de-Software-1) { projectV2(number: 54) { items { fieldValues } } }
+2026-11-29,74,Concluído,Semana 2026-W47,2026-11-16,GitHub GraphQL (projectV2),2026-11-29,repositoryOwner(login: FCTE-Qualidade-de-Software-1) { projectV2(number: 54) { items { fieldValues } } }
+2026-11-29,75,Concluído,Semana 2026-W47,2026-11-16,GitHub GraphQL (projectV2),2026-11-29,repositoryOwner(login: FCTE-Qualidade-de-Software-1) { projectV2(number: 54) { items { fieldValues } } }
+2026-11-29,76,Concluído,Semana 2026-W47,2026-11-16,GitHub GraphQL (projectV2),2026-11-29,repositoryOwner(login: FCTE-Qualidade-de-Software-1) { projectV2(number: 54) { items { fieldValues } } }
+2026-11-29,77,Concluído,Semana 2026-W47,2026-11-16,GitHub GraphQL (projectV2),2026-11-29,repositoryOwner(login: FCTE-Qualidade-de-Software-1) { projectV2(number: 54) { items { fieldValues } } }
+2026-11-29,78,Concluído,Semana 2026-W47,2026-11-16,GitHub GraphQL (projectV2),2026-11-29,repositoryOwner(login: FCTE-Qualidade-de-Software-1) { projectV2(number: 54) { items { fieldValues } } }
+2026-11-29,102,Concluído,Semana 2026-W47,2026-11-16,GitHub GraphQL (projectV2),2026-11-29,repositoryOwner(login: FCTE-Qualidade-de-Software-1) { projectV2(number: 54) { items { fieldValues } } }
+2026-11-29,103,Concluído,Semana 2026-W47,2026-11-16,GitHub GraphQL (projectV2),2026-11-29,repositoryOwner(login: FCTE-Qualidade-de-Software-1) { projectV2(number: 54) { items { fieldValues } } }
+2026-11-29,104,Concluído,Semana 2026-W47,2026-11-16,GitHub GraphQL (projectV2),2026-11-29,repositoryOwner(login: FCTE-Qualidade-de-Software-1) { projectV2(number: 54) { items { fieldValues } } }
+2026-11-29,105,Concluído,Semana 2026-W47,2026-11-16,GitHub GraphQL (projectV2),2026-11-29,repositoryOwner(login: FCTE-Qualidade-de-Software-1) { projectV2(number: 54) { items { fieldValues } } }
+2026-11-29,106,Concluído,Semana 2026-W47,2026-11-16,GitHub GraphQL (projectV2),2026-11-29,repositoryOwner(login: FCTE-Qualidade-de-Software-1) { projectV2(number: 54) { items { fieldValues } } }
+2026-11-29,107,Concluído,Semana 2026-W47,2026-11-16,GitHub GraphQL (projectV2),2026-11-29,repositoryOwner(login: FCTE-Qualidade-de-Software-1) { projectV2(number: 54) { items { fieldValues } } }
+2026-11-29,108,Concluído,Semana 2026-W47,2026-11-16,GitHub GraphQL (projectV2),2026-11-29,repositoryOwner(login: FCTE-Qualidade-de-Software-1) { projectV2(number: 54) { items { fieldValues } } }
+2026-11-29,109,Concluído,Semana 2026-W47,2026-11-16,GitHub GraphQL (projectV2),2026-11-29,repositoryOwner(login: FCTE-Qualidade-de-Software-1) { projectV2(number: 54) { items { fieldValues } } }
+2026-11-29,110,Concluído,Semana 2026-W47,2026-11-16,GitHub GraphQL (projectV2),2026-11-29,repositoryOwner(login: FCTE-Qualidade-de-Software-1) { projectV2(number: 54) { items { fieldValues } } }
+2026-11-29,111,Concluído,Semana 2026-W47,2026-11-16,GitHub GraphQL (projectV2),2026-11-29,repositoryOwner(login: FCTE-Qualidade-de-Software-1) { projectV2(number: 54) { items { fieldValues } } }
+2026-11-29,112,Concluído,Semana 2026-W47,2026-11-16,GitHub GraphQL (projectV2),2026-11-29,repositoryOwner(login: FCTE-Qualidade-de-Software-1) { projectV2(number: 54) { items { fieldValues } } }
+2026-11-29,113,Concluído,Semana 2026-W47,2026-11-16,GitHub GraphQL (projectV2),2026-11-29,repositoryOwner(login: FCTE-Qualidade-de-Software-1) { projectV2(number: 54) { items { fieldValues } } }
+2026-11-29,114,Concluído,Semana 2026-W47,2026-11-16,GitHub GraphQL (projectV2),2026-11-29,repositoryOwner(login: FCTE-Qualidade-de-Software-1) { projectV2(number: 54) { items { fieldValues } } }
+2026-11-29,115,Concluído,Semana 2026-W47,2026-11-16,GitHub GraphQL (projectV2),2026-11-29,repositoryOwner(login: FCTE-Qualidade-de-Software-1) { projectV2(number: 54) { items { fieldValues } } }
+2026-11-29,116,Concluído,Semana 2026-W47,2026-11-16,GitHub GraphQL (projectV2),2026-11-29,repositoryOwner(login: FCTE-Qualidade-de-Software-1) { projectV2(number: 54) { items { fieldValues } } }
+2026-11-29,117,Concluído,Semana 2026-W47,2026-11-16,GitHub GraphQL (projectV2),2026-11-29,repositoryOwner(login: FCTE-Qualidade-de-Software-1) { projectV2(number: 54) { items { fieldValues } } }
+2026-11-29,118,Concluído,Semana 2026-W47,2026-11-16,GitHub GraphQL (projectV2),2026-11-29,repositoryOwner(login: FCTE-Qualidade-de-Software-1) { projectV2(number: 54) { items { fieldValues } } }
+2026-11-29,119,Concluído,Semana 2026-W47,2026-11-16,GitHub GraphQL (projectV2),2026-11-29,repositoryOwner(login: FCTE-Qualidade-de-Software-1) { projectV2(number: 54) { items { fieldValues } } }
+2026-11-29,120,Concluído,Semana 2026-W47,2026-11-16,GitHub GraphQL (projectV2),2026-11-29,repositoryOwner(login: FCTE-Qualidade-de-Software-1) { projectV2(number: 54) { items { fieldValues } } }
+2026-11-29,121,Concluído,Semana 2026-W47,2026-11-16,GitHub GraphQL (projectV2),2026-11-29,repositoryOwner(login: FCTE-Qualidade-de-Software-1) { projectV2(number: 54) { items { fieldValues } } }
+2026-11-29,122,Concluído,Semana 2026-W47,2026-11-16,GitHub GraphQL (projectV2),2026-11-29,repositoryOwner(login: FCTE-Qualidade-de-Software-1) { projectV2(number: 54) { items { fieldValues } } }
+2026-11-29,123,Concluído,Semana 2026-W47,2026-11-16,GitHub GraphQL (projectV2),2026-11-29,repositoryOwner(login: FCTE-Qualidade-de-Software-1) { projectV2(number: 54) { items { fieldValues } } }
+2026-11-29,143,Concluído,Semana 2026-W48,2026-11-23,GitHub GraphQL (projectV2),2026-11-29,repositoryOwner(login: FCTE-Qualidade-de-Software-1) { projectV2(number: 54) { items { fieldValues } } }
