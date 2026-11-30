@@ -1,5 +1,22 @@
 [
  {
+  "additions": 27,
+  "author": {
+   "id": "U_kgDOB6x8lA",
+   "is_bot": false,
+   "login": "cadumotta",
+   "name": ""
+  },
+  "closedAt": null,
+  "createdAt": "2026-11-30T01:27:02Z",
+  "deletions": 24,
+  "mergedAt": null,
+  "number": 148,
+  "reviews": [],
+  "state": "OPEN",
+  "title": "Corrige a apresentação final conforme a revisão do Pedro"
+ },
+ {
   "additions": 13,
   "author": {
    "id": "U_kgDOB6x8lA",
