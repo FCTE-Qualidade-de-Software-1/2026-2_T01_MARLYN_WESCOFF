@@ -1,0 +1,4 @@
+data,sprint,planejadas,concluidas,pct_concluido,horas_estimadas,horas_realizadas,razao_esforco,custo,tempo_ciclo_mediana
+2026-12-01,E1 - 26/10/2026,14,14,100.0,20.5,26.0,1.27,384.02,0.5
+2026-12-01,E2,59,59,100.0,144.0,41.5,0.29,612.95,3.8
+2026-12-01,PC2,11,11,100.0,18.0,14.0,0.78,206.78,1.0
