@@ -13,6 +13,7 @@
 \setbeamercolor{title}{fg=mw}
 \setbeamerfont{frametitle}{series=\bfseries}
 \newcolumntype{L}{>{\raggedright\arraybackslash}X}
+\newcolumntype{P}[1]{>{\raggedright\arraybackslash}p{#1}}
 \title{Avaliação da qualidade do Moodle 5.3 LTS}
 \subtitle{ISO/IEC 25040, ISO/IEC 25010:2023 e GQM}
 \author{Bernardo Broetto Brun \textperiodcentered{} Carlos Eduardo Deusdara Motta \textperiodcentered{} João Pedro Sampaio Maciel\\Maykon Junio dos Santos Soares \textperiodcentered{} Pedro Goncalves Rocha}
@@ -25,7 +26,7 @@
 \begin{frame}{Fase 1 \textperiodcentered{} Requisitos da avaliação}
 \begin{columns}[T]
 \column{0.5\textwidth}
-\textbf{Produto:} Moodle 5.3 LTS (núcleo, sem plugins), WebApp COTS de código aberto.\\[0.5em]
+\textbf{Produto:} Moodle 5.3 LTS (núcleo, sem plugins), aplicação web de código aberto: software comercial (Pressman) e COTS (IEEE 1062).\\[0.5em]
 \textbf{Propósito:} entender a qualidade para apoiar a Coordenação de TI de uma instituição de ensino superior em três decisões:
 \begin{itemize}\small
 \item D1 adotar o núcleo para as tarefas acadêmicas;
@@ -42,17 +43,17 @@
 \begin{frame}[fragile]{Fase 2 \textperiodcentered{} GQM: objetivo $\rightarrow$ questões $\rightarrow$ métricas}
 \centering
 \begin{tikzpicture}[
-  g/.style={draw, rounded corners, fill=orange!15, font=\scriptsize\bfseries, align=center, minimum width=2.3cm, minimum height=0.7cm},
-  q/.style={draw, rounded corners, fill=blue!6, font=\tiny, align=left, text width=4.6cm, minimum height=0.36cm},
-  m/.style={draw, rounded corners, fill=green!7, font=\tiny, align=center, minimum width=1.9cm, minimum height=0.36cm}]
-\matrix[row sep=0.04cm, column sep=0.5cm] {
+  g/.style={draw, rounded corners, fill=orange!15, font=\scriptsize\bfseries, align=center, minimum width=2.3cm, minimum height=0.6cm},
+  q/.style={draw, rounded corners, fill=blue!6, font=\tiny, align=left, text width=6.1cm, minimum height=0.33cm},
+  m/.style={draw, rounded corners, fill=green!7, font=\tiny, align=center, minimum width=1.9cm, minimum height=0.33cm}]
+\matrix[row sep=0.02cm, column sep=0.5cm] {
  & \node[q] (q11) {Q1.1 O núcleo, sem plugins, dá conta das tarefas?}; & \node[m] (m11) {M1.1 Cobertura}; \\
  \node[g] (g1) {G1 Adequação\\funcional (D1)}; & \node[q] (q12) {Q1.2 Notas e prazos saem como a instituição espera?}; & \node[m] (m12) {M1.2 Correção}; \\
- & \node[q] (q13) {Q1.3 As tarefas saem pelo caminho previsto, sem improviso?}; & \node[m] (m13) {M1.3 Pertinência}; \\[0.1cm]
+ & \node[q] (q13) {Q1.3 As tarefas saem pelo caminho previsto, sem improviso?}; & \node[m] (m13) {M1.3 Pertinência}; \\[0.05cm]
  & \node[q] (q21) {Q2.1 Os dados entram e saem pelos arquivos dos outros sistemas?}; & \node[m] (m21) {M2.1 Intercâmbio}; \\
  \node[g] (g2) {G2 Compati-\\bilidade (D2)}; & \node[q] (q22) {Q2.2 Os dados chegam como saíram?}; & \node[m] (m22) {M2.2 Integridade}; \\
  & \node[q] (q23) {Q2.3 Um sistema externo consegue usar o Moodle?}; & \node[m] (m23) {M2.3 REST}; \\
- & \node[q] (q24) {Q2.4 Divide o servidor sem atrapalhar?}; & \node[m] (m24) {M2.4 Coexistência}; \\[0.1cm]
+ & \node[q] (q24) {Q2.4 Divide o servidor sem atrapalhar?}; & \node[m] (m24) {M2.4 Coexistência}; \\[0.05cm]
  & \node[q] (q31) {Q3.1 Funciona nos dispositivos dos usuários?}; & \node[m] (m31) {M3.1 Acesso}; \\
  \node[g] (g3) {G3 Flexi-\\bilidade (D3)}; & \node[q] (q32) {Q3.2 A TI pode escolher a versão de PHP?}; & \node[m] (m32) {M3.2 PHP}; \\
  & \node[q] (q33) {Q3.3 Instala e atualiza pela documentação, em tempo previsível?}; & \node[m] (m33) {M3.3 Sucesso \textperiodcentered{} M3.4 Tempo}; \\
@@ -62,7 +63,7 @@
   \foreach \q in \qs \draw[-{Stealth}] (\g.east) -- (\q.west);
 \foreach \q/\m in {q11/m11,q11/m13,q12/m12,q13/m13,q21/m21,q22/m21,q22/m22,q23/m23,q24/m24,q31/m31,q32/m32,q33/m33,q34/m35}
   \draw[-{Stealth}] (\q.east) -- (\m.west);
-\end{tikzpicture}\\[0.2em]
+\end{tikzpicture}\\[0.1em]
 {\scriptsize Cada questão tem hipótese (resposta esperada), separada do critério de julgamento (o que se aceita).}
 \end{frame}
 \note{Ler uma questão de cada objetivo antes da métrica: ``Q1.2: notas e prazos saem como a instituição espera? Medimos com M1.2, os 20 casos do oráculo.'' ``Q2.2: os dados chegam como saíram? Medimos com M2.1 e M2.2.'' ``Q3.1: funciona nos dispositivos dos usuários? Medimos com M3.1, as 8 tarefas nos 4 ambientes.''}
@@ -99,9 +100,9 @@ O critério de julgamento (o que se aceita) é separado e está no próximo slid
 \begin{tabular}{@{}cl@{}}
 \toprule
 4 & Excelente: nenhuma ação \\
-3 & Bom: desvio pequeno, com contorno \\
+3 & Bom: desvio pequeno, com contorno conhecido \\
 2 & Insuficiente: ação antes da migração \\
-1 & Crítico: bloqueia a migração \\
+1 & Crítico: impede a tarefa ou corrompe dados \\
 \bottomrule
 \end{tabular}\\[0.6em]
 Limites por métrica fixados \textbf{antes} da coleta (ex.: M2.3: 6/6 $\rightarrow$ 4; 5/6 $\rightarrow$ 3; 4/6 $\rightarrow$ 2).
@@ -135,7 +136,7 @@ Limites por métrica fixados \textbf{antes} da coleta (ex.: M2.3: 6/6 $\rightarr
 \begin{frame}{Fase 4 \textperiodcentered{} Execução e evidências}
 \small
 \begin{itemize}
-\item Coleta automatizada por \textbf{scripts versionados}, executada numa máquina compartilhada; cada responsável confere a sua métrica.
+\item Coleta automatizada por \textbf{scripts versionados}, executada numa máquina compartilhada; a conferência por segundo integrante (R6) passou para a revisão dos PRs.
 \item \textbf{Playwright} na interface: Chrome e Firefox do Windows, Firefox do Ubuntu, Android emulado (M3.1) e PHP 8.3 $\times$ 8.4 (M3.2).
 \item \textbf{API do Moodle} e \texttt{faketime}: 20 casos do oráculo (M1.2), relógio em D 23:58, D+1 00:01…
 \item \textbf{Contêiner novo da imagem-base} em cada uma das 6 execuções de M3.3, com o \texttt{script} gravando log e tempos.
@@ -145,7 +146,7 @@ Limites por métrica fixados \textbf{antes} da coleta (ex.: M2.3: 6/6 $\rightarr
 
 \begin{frame}{Fase 4 \textperiodcentered{} Métricas calculadas e comparação com os critérios}
 \scriptsize
-\begin{tabularx}{\linewidth}{p{2.6cm}p{2.3cm}p{0.6cm}p{1.8cm}L}
+\begin{tabularx}{\linewidth}{P{2.6cm}P{2.3cm}P{0.6cm}P{1.8cm}L}
 \toprule
 Métrica & Valor & Nota & Hipótese & Observação \\
 \midrule
@@ -167,7 +168,7 @@ M3.5 Preservação & 40/40 = 1,00 & 4 & confirmada & 3 atualizações \\
 
 \begin{frame}{Fase 4 \textperiodcentered{} Respostas aos objetivos e decisões}
 \small
-\begin{tabularx}{\linewidth}{p{2.6cm}p{2.6cm}p{2.6cm}L}
+\begin{tabularx}{\linewidth}{P{2.6cm}P{2.6cm}P{2.6cm}L}
 \toprule
 Objetivo & Critério congelado & Sensibilidade & Decisão recomendada \\
 \midrule
@@ -181,7 +182,7 @@ A única nota 1 (Q1.2, caso A-04) vem da \textbf{escala de exibição} da soma n
 
 \begin{frame}{Problemas encontrados no produto}
 \small
-\begin{tabularx}{\linewidth}{p{5.2cm}L}
+\begin{tabularx}{\linewidth}{P{5.2cm}L}
 \toprule
 Problema e evidência & Consequência para os usuários \\
 \midrule
@@ -199,7 +200,7 @@ PHP-FPM por \texttt{FilesMatch} quebra as rotas \texttt{.php} do roteador (\text
 \column{0.42\textwidth}
 \small
 \textbf{Problema:} publicação no servidor compartilhado (M2.4 = 2; roteador com 404).\\[0.3em]
-\textbf{Prioridade:} menor nota de G2 ligada ao produto em operação; atinge todo servidor montado pelo script; correção objetiva e verificável.\\[0.3em]
+\textbf{Prioridade:} a única nota 1 (A-04) não admite ação sobre o produto, porque a divergência está no desenho do caso; por isso, a nota 2 de G2 (M2.4), que atinge todo servidor montado pelo script e tem correção objetiva e verificável.\\[0.3em]
 \textbf{Ação} (no \texttt{preparar\_servidor.sh}, incorporada ao repositório):
 \begin{itemize}\scriptsize
 \item \texttt{reload} em vez de \texttt{restart};
@@ -208,7 +209,7 @@ PHP-FPM por \texttt{FilesMatch} quebra as rotas \texttt{.php} do roteador (\text
 \end{itemize}
 \column{0.56\textwidth}
 \scriptsize
-\begin{tabularx}{\linewidth}{Lp{1.8cm}p{1.8cm}}
+\begin{tabularx}{\linewidth}{LP{1.8cm}P{1.8cm}}
 \toprule
 Medida & Antes & Depois \\
 \midrule
@@ -229,13 +230,13 @@ Medido com os mesmos instrumentos da coleta, num servidor novo da mesma imagem-b
 \item \textbf{Relógio do oráculo:} \texttt{faketime} congelado travou um caso; refeito com o relógio deslocado.
 \item \textbf{Firefox no Windows:} 3 tarefas passaram só na repetição prevista no plano.
 \item \textbf{Sem resposta:} Android em aparelho real; tempo de instalação por uma pessoa (M3.4 mede um procedimento automatizado); conferência independente (R6) depende da revisão dos PRs.
-\item \textbf{Piloto não feito:} a lista de 40 itens de M3.5 foi congelada antes da primeira atualização.
+\item \textbf{Piloto não feito:} a lista de 40 itens de M3.5 foi congelada antes da primeira atualização, e os limites de M3.4 ficaram como valores candidatos, sem calibração.
 \end{itemize}
 \end{frame}
 
 \begin{frame}{Gestão do projeto \textperiodcentered{} modelo de informação do PSM}
 \scriptsize
-\begin{tabularx}{\linewidth}{p{4.1cm}p{2.3cm}p{2.8cm}L}
+\begin{tabularx}{\linewidth}{P{4.1cm}P{2.3cm}P{2.8cm}L}
 \toprule
 Necessidade de informação & Categoria & Medidas $\rightarrow$ indicador & Decisões tomadas \\
 \midrule
@@ -254,7 +255,8 @@ O esforço é equilibrado? As estimativas são confiáveis? & Recursos e Custos 
 \textbf{O que mudou ao longo do semestre}
 \begin{itemize}\scriptsize
 \item E1: 0 PRs e 100\% das linhas nas 48 h finais.
-\item PC2: 37 PRs mergeados, 16,5\% das linhas nas 48 h finais; 18 PRs com revisão registrada.
+\item PC2: 37 PRs mergeados, 16,65\% das linhas nas 48 h finais; 18 PRs com revisão registrada.
+\item E2: 20 PRs mergeados, \textbf{99,5\%} das linhas nas 48 h finais: o squash do \#145 pôs a Fase 4 inteira num commit de 24/11, e o congelamento (DG-08) não foi cumprido.
 \item Comprometido $\times$ concluído: W46 9/9; \textbf{W47 3/18}: a coleta atrasou e se concentrou em 22/11.
 \end{itemize}
 \textbf{Compromissos da retrospectiva}
@@ -266,7 +268,7 @@ O esforço é equilibrado? As estimativas são confiáveis? & Recursos e Custos 
 \textbf{As mudanças melhoraram a avaliação?} Em parte:
 \begin{itemize}\scriptsize
 \item \textbf{Sim:} rastreabilidade entre dados e conclusões (scripts, READMEs, sha256 das referências, tentativas guardadas) e revisão registrada em PR.
-\item \textbf{Não:} o cronograma da coleta escorregou (W47), e a conferência por segundo integrante ficou para a revisão final.
+\item \textbf{Não:} o cronograma da coleta escorregou (W47), a entrega voltou a se concentrar na véspera (E2), e a conferência por segundo integrante ficou para a revisão final.
 \end{itemize}
 \end{columns}
 \end{frame}
@@ -274,20 +276,21 @@ O esforço é equilibrado? As estimativas são confiáveis? & Recursos e Custos 
 \begin{frame}{Relatos dos integrantes}
 \scriptsize
 Cada integrante, em cerca de 1 minuto: \textbf{contribuição}, \textbf{o que aprendeu} sobre avaliação de qualidade de produto, \textbf{uma dificuldade} e como lidou, \textbf{o que faria diferente}.\\[0.6em]
-\begin{tabularx}{\linewidth}{p{3.6cm}L}
+\begin{tabularx}{\linewidth}{P{3.6cm}L}
 \toprule
 Bernardo Broetto Brun & Liderança da E2, G1, oráculo de M1.2 e coleta de M1.1/M1.3, gestão na GitPage, correções do artigo \\
 Carlos Eduardo Deusdara Motta & G2, construtos e dados da gestão, plano de execução, comparação de registros e julgamento automático \\
 João Pedro Sampaio Maciel & Abstraction sheets e diagrama GQM, plano da Fase 3, gerador da massa de dados, M3.1 e M3.2 \\
 Maykon Junio dos Santos Soares & GitPage e artigo, script do servidor, M2.3/M2.4, correções do GQM, automação das coletas e ação de melhoria \\
-Pedro Goncalves Rocha & G3, construtos de custos e scripts da gestão, decisões de gestão, M3.3 a M3.5 \\
+Pedro Goncalves Rocha & G3, construtos de custos e scripts da gestão, decisões de gestão, responsável por M3.3 a M3.5, revisão dos PRs e vistoria dos conceitos depois do PC2 \\
 \bottomrule
 \end{tabularx}
 \end{frame}
 
 \begin{frame}{Obrigado}
 \centering
-\Large GitPage: \texttt{fcte-qualidade-de-software-1.github.io/2026-2\_T01\_MARLYN\_WESCOFF}\\[1em]
-\normalsize Evidências: \texttt{dados/avaliacao/} \textperiodcentered{} Artigo: release E2 \textperiodcentered{} Ação de melhoria: \texttt{scripts/preparar\_servidor.sh}
+\Large GitPage\\[0.3em]
+\normalsize\texttt{fcte-qualidade-de-software-1.github.io/2026-2\_T01\_MARLYN\_WESCOFF}\\[1.2em]
+\small Evidências: \texttt{dados/avaliacao/} \textperiodcentered{} Artigo: release E2 \textperiodcentered{} Ação de melhoria: \texttt{scripts/preparar\_servidor.sh}
 \end{frame}
 \end{document}
